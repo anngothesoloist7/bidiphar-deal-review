@@ -16,7 +16,7 @@ work for both shareholders and an investor.
 
 ![Returns by structure](docs/img/irr.svg)
 
-## How it works
+## How it works (AI Agents involved)
 
 ![Workflow](docs/img/workflow.svg)
 
