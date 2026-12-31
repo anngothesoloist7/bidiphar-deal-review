@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bidiphar deal review</title>
+<meta name="claude:search" content="Interactive investment case study of a rejected private share placement at the Vietnamese drug maker Bidiphar. The reader moves sliders for entry price, growth, plant returns and exit multiple and sees the five-year return of four deal structures. Also shows the shareholder vote, a peer comparison and the AI extraction workflow. Also known as a deal calculator, IRR calculator or investment memo demo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16191c);--panel:light-dark(#d5dbe0,#262c31);--ink:light-dark(#111417,#f1f3f4);--soft:light-dark(#4b545b,#b3bcc3);--grey:light-dark(#8a949c,#737e87);--line:light-dark(#c3cbd1,#3a4249);--red:light-dark(#d0201a,#ff6a5e);--on:light-dark(#fff,#16191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+section>div,header>div,footer>div{max-width:1200px;margin:auto;padding:44px 20px}
+header,.band{background:var(--panel)}
+h1,h2,h3,.big{font-family:"Inter Tight",Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);font-weight:700;max-width:19ch}
+h2{font-size:clamp(25px,3.2vw,34px);font-weight:700;margin-bottom:12px}h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}a{color:inherit}
+small,.s{font-size:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.vote{display:flex;gap:2px;height:56px;margin:14px 0 8px}
+.vote i{border-radius:4px;font:600 17px Inter,Arial,sans-serif;color:var(--on);padding:0 12px;display:flex;align-items:center;white-space:nowrap}
+.tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;margin-top:22px}
+label{display:block;margin-bottom:16px}label span{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+output{font-weight:600;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px;accent-color:var(--ink);margin:0}
+select,button{font:16px Inter,Arial,sans-serif;min-height:44px;border:1px solid var(--grey);border-radius:4px;background:var(--bg);color:var(--ink);padding:0 14px}
+select{width:100%;margin-top:4px}button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--on);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.big{font-size:clamp(56px,9vw,92px);font-weight:700}
+.bar{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;align-items:center;margin:4px 0;font-size:15px}
+.plot{position:relative;height:36px}
+.plot b{position:absolute;top:8px;height:20px;background:var(--grey)}.on .plot b{background:var(--ink)}.on{font-weight:600}
+.plot i{position:absolute;top:0;bottom:0;width:0;border-left:1px solid var(--line)}.plot i.min{border-left:1.5px dashed var(--red);z-index:1}
+.plot em{position:absolute;top:6px;font-style:normal;font-variant-numeric:tabular-nums;margin:0 4px;padding:0 3px;background:var(--bg);line-height:24px;z-index:2;white-space:nowrap}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;margin-top:10px}
+.flow div{text-align:center;font-size:13px}.flow .c{height:120px;position:relative}
+.flow .c b{position:absolute;left:50%;width:24px;margin-left:-12px;background:var(--grey)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}td:nth-child(2),th:nth-child(2){font-weight:600}
+.scroll{overflow-x:auto}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px;margin-top:20px}
+.steps div{background:var(--bg);padding:16px}.steps .me{background:var(--ink);color:var(--on)}.steps p{font-size:14.5px;margin:0}
+@media(max-width:820px){.two,.tool,.three,.steps{grid-template-columns:minmax(0,1fr)}.tool{gap:20px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:9px 4px}.bar{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:10px}.vote i{font-size:14px;padding:0 8px}}
+</style>
+</head>
+<body>
+<header><div class="two">
+<div><h1>Shareholders rejected this deal. A lower price could revive it.</h1>
+<p style="margin-top:16px">Bidiphar, a listed Vietnamese drug maker, wanted to sell 23.3 million new shares at VND 50,000 to fund two plants. News reports covered the plan. The meeting minutes show it lost.</p></div>
+<div><h3>Vote on the placement, 25 April 2026</h3><div class="vote" id="vote" role="img"></div>
+<p class="s" id="votenote"></p>
+<p><b>My recommendation:</b> do not pay VND 50,000. Offer to buy 12 million shares in two stages at VND 40,000, with the second payment only after the new plant is certified.</p></div>
+</div></header>
+
+<section><div>
+<h2>Test the deal yourself</h2>
+<p>Choose a structure and change the assumptions. The return is the investor's yearly gain over five years (IRR).</p>
+<div class="tool">
+<div>
+<div class="row" id="cases" role="group" aria-label="Scenario"></div>
+<label><span>Deal structure</span><select id="structure"></select></label>
+<label><span><span id="pricename"></span><output id="o-price"></output></span><input type="range" id="price" min="30000" max="60000" step="100"></label>
+<label><span>Core profit growth a year<output id="o-growth"></output></span><input type="range" id="growth" min="0" max="20" step="0.1"></label>
+<label><span>Return on the new plants<output id="o-ret"></output></span><input type="range" id="ret" min="0" max="30" step="0.5"></label>
+<label><span>Price/earnings multiple at exit<output id="o-pe"></output></span><input type="range" id="pe" min="6" max="20" step="0.1"></label>
+<label><span>New plants</span><select id="timing"><option value="0">About two years late, not certified</option><option value="1">As planned</option><option value="2">Faster start</option></select></label>
+<label id="rightsbox"><span>Rights issue price for existing holders<output id="o-rights"></output></span><input type="range" id="rights" min="12000" max="40000" step="500"></label>
+</div>
+<div>
+<div class="s" id="name"></div><div class="big" id="irr" aria-live="polite"></div>
+<p id="verdict"></p>
+<h3 style="margin-top:22px">All four structures under these assumptions</h3><div id="bars"></div>
+<p class="s">Dashed line: 15% minimum we assume for a minority stake in a listed company.</p>
+<h3 style="margin-top:22px">Investor cash flow by year, VND billion</h3><div class="flow" id="flow"></div>
+</div></div></div></section>
+
+<section class="band"><div>
+<h2>Three facts that change the case</h2>
+<div class="three" id="finds"></div></div></section>
+
+<section><div><h2>Bidiphar performs in line with its peers</h2>
+<div class="scroll"><table id="peers"></table></div>
+<p class="s" style="margin-top:12px">FY2025 unless stated. Prices at <span id="date"></span>. Imexpharm fell sharply in December 2026, so the 60-day row is the fairer comparison.</p></div></section>
+
+<section class="band"><div><h2>How AI agents did the reading</h2>
+<p>The filings are scans with no text layer. So AI agents read every page image, a second agent repeats the work without seeing the first, and I check a random sample.</p>
+<div class="steps" id="steps"></div>
+<p class="s" style="margin-top:14px">Agreement between agents is not proof: they use the same model and could share a mistake. No errors in 20 checked figures still allows a true error rate of up to about 15%.</p></div></section>
+
+<section><div><h2>What I would do next</h2><div class="three">
+<div><h3>1. Two-stage shares</h3><p>If the state fund supports it. Pay at most about VND 40,500 a share, and the second half only after EU-GMP certification.</p></div>
+<div><h3>2. Convertible bond</h3><p>If the fund refuses early dilution. Aim to convert near VND 40,000, with security and a limit on new debt.</p></div>
+<div><h3>3. Walk away</h3><p>If neither works, or if the plant under construction is not part of the plan. Look again once it is certified.</p></div>
+</div></div></section>
+
+<footer class="band"><div><p class="s"><b>Limits.</b> Independent exercise based on public documents, not investment advice and not a real mandate. The model leaves out profit kept in the company, different debt levels at exit, taxes on gains and fees. It assumes the plant under construction is one of the two in the proposal. Votes by holder are not published.</p>
+<p class="s"><b>Who did what.</b> AI agents extracted the figures, wrote the code and drafted the model and memo. The analyst set the question, approved the assumptions, checked a random sample and decided the recommendation.</p></div></footer>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),A=D.a;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pct=v=>(v*100).toFixed(1)+'%',num=v=>Math.round(v).toLocaleString('en-US');
+const NAMES=['Rejected terms','Buy on the exchange','Two-stage shares','Convertible bond'];
+const PRICE=['Price per share','Price per share','Price per share, both stages','Conversion price'];
+const state={s:2,prices:[...D.prices],growth:0,ret:0,pe:0,timing:1,rights:A.rightsPrice};
+
+function irr(f){let lo=-.95,hi=5;const v=r=>f.reduce((s,c,t)=>s+c/(1+r)**t,0);
+  if(v(lo)<0)return -1;for(let i=0;i<120;i++){const m=(lo+hi)/2;v(m)>0?lo=m:hi=m}return lo}
+/* Same calculation as outputs/model.xlsx, sheet Returns. Money in VND, shares in units. */
+function run(s,price,x){
+  const c=D.cases[x.timing],money=A.rightsShares*A.rightsPrice,rs=x.rights===A.rightsPrice?A.rightsShares:Math.round(money/x.rights);
+  const bond=s===3,isC=s===2,primary=s!==1,t1=bond?0:[A.offered,A.offered,A.stage][s],t2=isC?A.stage*c.t2:0;
+  const rights=isC||bond?rs:0,rp=rights*x.rights;
+  let core=A.base,equity=primary?t1*price+rp+(bond?A.bond:0):0,total=A.shares+(primary?t1:0)+rights,mine=t1;
+  const flow=[bond?-A.bond:-t1*price],coupon=bond?A.bond*A.coupon:0;
+  for(let t=1;t<=5;t++){
+    core*=1+x.growth;
+    if(t===3&&t2){equity+=t2*price;total+=t2;mine+=t2}
+    const cash=equity-A.need*A.spend[Math.min(t,3)-1];
+    const profit=core+A.budget*x.ret*c.ramp[t-1]+(cash*(cash>=0?A.deposit:A.borrow)-coupon)*(1-A.tax);
+    if(bond){let f=coupon;
+      if(t===5){const n=A.bond/price,conv=x.pe*(profit+coupon*(1-A.tax))*n/(total+n),y=A.minYield;
+        f+=Math.max(conv,A.bond*(1+(y-A.coupon)*((1+y)**5-1)/y))}
+      flow.push(f)
+    }else flow.push((c.payout+(t===5?x.pe:0))*profit*mine/total-(t===2?t2*price:0));
+  }
+  return {irr:irr(flow),flow};
+}
+const inputs=()=>({growth:state.growth,ret:state.ret,pe:state.pe,timing:state.timing,rights:state.rights});
+
+/* Self-test: the twelve published results must match the workbook. */
+const got=D.cases.map(c=>[0,1,2,3].map(s=>run(s,D.prices[s],{growth:c.growth,ret:c.ret,pe:c.pe,timing:D.cases.indexOf(c),rights:A.rightsPrice}).irr));
+document.documentElement.dataset.check=JSON.stringify(got);
+
+const LO=-.2,HI=.4,X=v=>(Math.min(HI,Math.max(LO,v))-LO)/(HI-LO)*100;
+function draw(){
+  const s=state.s,x=inputs(),r=run(s,state.prices[s],x);
+  $('structure').value=s;$('pricename').textContent=PRICE[s];$('price').value=state.prices[s];$('o-price').textContent='VND '+num(state.prices[s]);
+  $('growth').value=state.growth*100;$('o-growth').textContent=pct(state.growth);$('ret').value=state.ret*100;$('o-ret').textContent=pct(state.ret);
+  $('pe').value=state.pe;$('o-pe').textContent=state.pe.toFixed(1)+'x';$('timing').value=state.timing;
+  $('rights').value=state.rights;$('o-rights').textContent='VND '+num(state.rights);$('rightsbox').hidden=s<2;
+  $('name').textContent=NAMES[s]+' at VND '+num(state.prices[s]);$('irr').textContent=pct(r.irr);
+  $('verdict').textContent=r.irr>=A.min?'Clears the 15% minimum.':r.irr<0?'Loses money.':'Below the 15% minimum.';
+  $('bars').innerHTML=NAMES.map((n,i)=>{const v=run(i,state.prices[i],x).irr,a=X(Math.min(0,v)),w=Math.abs(X(v)-X(0));
+    const end=v>=0?`left:${a+w}%;border-radius:0`:`right:${100-a}%`;
+    return `<div class="bar${i===s?' on':''}"><span>${n}</span><div class="plot"><i style="left:${X(0)}%"></i><i class="min" style="left:${X(A.min)}%"></i><b style="left:${a}%;width:${w}%;border-radius:${v>=0?'0 4px 4px 0':'4px 0 0 4px'}"></b><em style="${end}">${pct(v)}</em></div></div>`}).join('');
+  const top=Math.max(...r.flow,0),bot=Math.min(...r.flow,0),H=84,k=H/(top-bot||1);
+  $('flow').innerHTML=r.flow.map((v,t)=>{const h=Math.abs(v)*k,y=18+(v>=0?(top-v)*k:top*k);
+    return `<div><div class="c"><b style="top:${y}px;height:${Math.max(h,1)}px;border-radius:${v>=0?'4px 4px 0 0':'0 0 4px 4px'}"></b><span style="position:absolute;left:0;right:0;top:${v>=0?y-20:y+h}px">${num(v/1e9)}</span></div>Year ${t}</div>`}).join('');
+  document.querySelectorAll('#cases button').forEach((b,i)=>{const c=D.cases[i];b.setAttribute('aria-pressed',state.timing===i&&Math.abs(c.growth-state.growth)<1e-9&&Math.abs(c.ret-state.ret)<1e-9&&Math.abs(c.pe-state.pe)<1e-9)});
+}
+function preset(i){const c=D.cases[i];Object.assign(state,{growth:c.growth,ret:c.ret,pe:c.pe,timing:i});draw()}
+
+$('structure').innerHTML=NAMES.map((n,i)=>`<option value="${i}">${n}</option>`).join('');
+$('cases').innerHTML=['Low case','Base case','High case'].map(n=>`<button type="button">${n}</button>`).join('')+'<button type="button" id="reset">Reset</button>';
+[...$('cases').children].slice(0,3).forEach((b,i)=>b.onclick=()=>preset(i));
+$('reset').onclick=()=>{state.s=2;state.prices=[...D.prices];state.rights=A.rightsPrice;preset(1)};
+$('structure').onchange=e=>{state.s=+e.target.value;draw()};$('timing').onchange=e=>{state.timing=+e.target.value;draw()};
+$('price').oninput=e=>{state.prices[state.s]=+e.target.value;draw()};
+$('growth').oninput=e=>{state.growth=+e.target.value/100;draw()};$('ret').oninput=e=>{state.ret=+e.target.value/100;draw()};
+$('pe').oninput=e=>{state.pe=+e.target.value;draw()};$('rights').oninput=e=>{state.rights=+e.target.value;draw()};
+
+const V=D.vote;$('vote').setAttribute('aria-label',`For ${V[0]}%, against ${V[1]}%, no opinion ${V[2]}%`);
+$('vote').innerHTML=`<i style="flex:${V[0]};background:var(--ink)">For ${V[0]}%</i><i style="flex:${V[1]};background:var(--red)">Against ${V[1].toFixed(2)}%</i><i style="flex:${V[2]};background:var(--grey);padding:0"></i>`;
+$('votenote').textContent=`No opinion: ${V[2]}%. Shareholders had approved the plan in 2023, 2024 and 2025, but no sale took place.`;
+$('finds').innerHTML=D.finds.map(f=>`<div><div class="big" style="font-size:52px">${esc(f[0])}</div><p style="margin-top:8px">${esc(f[1])}</p></div>`).join('');
+$('peers').innerHTML='<thead><tr>'+D.peers[0].map(h=>`<th>${esc(h)}</th>`).join('')+'</tr></thead><tbody>'+D.peers.slice(1).map(r=>'<tr>'+r.map(c=>`<td>${esc(c)}</td>`).join('')+'</tr>').join('')+'</tbody>';
+$('steps').innerHTML=D.steps.map((s,i)=>`<div${i===3?' class="me"':''}><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+$('date').textContent=D.date;
+const start=d=>{preset(1);if(d&&d.prices){Object.assign(state,d);draw()}};
+window.claude?.hot?.snapshot?.(()=>state);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>

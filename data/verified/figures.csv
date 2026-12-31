@@ -1,0 +1,205 @@
+company,period,item,value,report,page,label,code,status
+DBD,FY2025,net_revenue,1865379589631,DBD_FY2025,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,manually confirmed
+DBD,FY2025,cogs,981000795265,DBD_FY2025,10,Giá vốn hàng bán và dịch vụ cung cấp,11,agents agree
+DBD,FY2025,selling_admin_expense,558102950504,DBD_FY2025,10,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+DBD,FY2025,profit_before_tax,346082036380,DBD_FY2025,10,Tổng lợi nhuận kế toán trước thuế,50,agents agree
+DBD,FY2025,net_profit_parent,291940164606,DBD_FY2025,11,Lợi nhuận sau thuế của cổ đông công ty mẹ,61,agents agree
+DBD,FY2025,cash_and_deposits,611983644602,DBD_FY2025,8,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+DBD,FY2025,trade_receivables,495347003230,DBD_FY2025,8,Phải thu ngắn hạn của khách hàng,131,agents agree
+DBD,FY2025,inventory,366109634763,DBD_FY2025,8,Hàng tồn kho,140,agents agree
+DBD,FY2025,total_assets,2596213715266,DBD_FY2025,8,TỔNG CỘNG TÀI SẢN,270,agents agree
+DBD,FY2025,trade_payables,217824029248,DBD_FY2025,9,Phải trả người bán ngắn hạn,311,agents agree
+DBD,FY2025,total_debt,175214775628,DBD_FY2025,9,Vay ngắn hạn + Vay dài hạn,320+338,agents agree
+DBD,FY2025,equity,1735978930677,DBD_FY2025,9,VỐN CHỦ SỞ HỮU,400,agents agree
+DBD,FY2025,depreciation_amortization,51021340822,DBD_FY2025,12,Khấu hao và hao mòn tài sản cố định,02,agents agree
+DBD,FY2025,operating_cash_flow,615187352067,DBD_FY2025,12,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+DBD,FY2025,capex,408573235412,DBD_FY2025,12,"Tiền chi để mua sắm, xây dựng tài sản cố định",21,agents agree
+DBD,FY2024,net_revenue,1727548387571,DBD_FY2025,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+DBD,FY2024,cogs,894975138716,DBD_FY2025,10,Giá vốn hàng bán và dịch vụ cung cấp,11,agents agree
+DBD,FY2024,selling_admin_expense,526980764878,DBD_FY2025,10,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+DBD,FY2024,profit_before_tax,325135524331,DBD_FY2025,10,Tổng lợi nhuận kế toán trước thuế,50,agents agree
+DBD,FY2024,net_profit_parent,275181949187,DBD_FY2025,11,Lợi nhuận sau thuế của cổ đông công ty mẹ,61,agents agree
+DBD,FY2024,cash_and_deposits,438618497125,DBD_FY2025,8,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,manually confirmed
+DBD,FY2024,trade_receivables,504877324434,DBD_FY2025,8,Phải thu ngắn hạn của khách hàng,131,agents agree
+DBD,FY2024,inventory,505380962218,DBD_FY2025,8,Hàng tồn kho,140,agents agree
+DBD,FY2024,total_assets,2264206532716,DBD_FY2025,8,TỔNG CỘNG TÀI SẢN,270,agents agree
+DBD,FY2024,trade_payables,160802900081,DBD_FY2025,9,Phải trả người bán ngắn hạn,311,agents agree
+DBD,FY2024,total_debt,63913500637,DBD_FY2025,9,Vay ngắn hạn + Vay dài hạn,320+338,agents agree
+DBD,FY2024,equity,1661140815717,DBD_FY2025,9,VỐN CHỦ SỞ HỮU,400,manually confirmed
+DBD,FY2024,depreciation_amortization,48112079145,DBD_FY2025,12,Khấu hao và hao mòn tài sản cố định,02,agents agree
+DBD,FY2024,operating_cash_flow,264730278527,DBD_FY2025,12,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+DBD,FY2024,capex,148745141676,DBD_FY2025,12,"Tiền chi để mua sắm, xây dựng tài sản cố định",21,agents agree
+DBD,FY2023,net_revenue,1651769578959,DBD_FY2024,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,manually confirmed
+DBD,FY2023,cogs,853249521398,DBD_FY2024,10,Giá vốn hàng bán và dịch vụ cung cấp,11,agents agree
+DBD,FY2023,selling_admin_expense,501538491148,DBD_FY2024,10,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+DBD,FY2023,profit_before_tax,320086360285,DBD_FY2024,10,Tổng lợi nhuận kế toán trước thuế,50,agents agree
+DBD,FY2023,net_profit_parent,269054870446,DBD_FY2024,11,Lợi nhuận sau thuế của cổ đông công ty mẹ,61,agents agree
+DBD,FY2023,cash_and_deposits,309030298841,DBD_FY2024,8,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+DBD,FY2023,trade_receivables,499325523670,DBD_FY2024,8,Phải thu ngắn hạn của khách hàng,131,agents agree
+DBD,FY2023,inventory,487852855794,DBD_FY2024,8,Hàng tồn kho,140,agents agree
+DBD,FY2023,total_assets,1988909304796,DBD_FY2024,8,TỔNG CỘNG TÀI SẢN,270,agents agree
+DBD,FY2023,trade_payables,125403585498,DBD_FY2024,9,Phải trả người bán ngắn hạn,311,agents agree
+DBD,FY2023,total_debt,79267119497,DBD_FY2024,9,Vay ngắn hạn + Vay dài hạn,320+338,agents agree
+DBD,FY2023,equity,1432841539789,DBD_FY2024,9,VỐN CHỦ SỞ HỮU,400,agents agree
+DBD,FY2023,depreciation_amortization,45969672283,DBD_FY2024,12,Khấu hao và hao mòn,02,agents agree
+DBD,FY2023,operating_cash_flow,282356349505,DBD_FY2024,12,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+DBD,FY2023,capex,133693568807,DBD_FY2024,12,"Tiền chi để mua sắm, xây dựng tài sản cố định",21,agents agree
+DBD,9M2026,net_revenue,1379839391980,DBD_Q3_2026,6,Doanh thu thuần về bán hàng và cung cấp dịch vụ (10=01-02),10,agents agree
+DBD,9M2026,net_profit_parent,253910251894,DBD_Q3_2026,6,Lợi nhuận sau thuế (60=50-51-52),60,agents agree
+DBD,9M2025,net_revenue,1355280442229,DBD_Q3_2026,6,Doanh thu thuần về bán hàng và cung cấp dịch vụ (10=01-02),10,agents agree
+DBD,9M2025,net_profit_parent,231254791150,DBD_Q3_2026,6,Lợi nhuận sau thuế (60=50-51-52),60,agents agree
+DHG,FY2025,net_revenue,5266962684050,DHG_FY2025,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ (10=01-02),10,agents agree
+DHG,FY2025,cogs,2760593928931,DHG_FY2025,10,Giá vốn hàng bán,11,agents agree
+DHG,FY2025,selling_admin_expense,1553700225450,DHG_FY2025,10,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+DHG,FY2025,profit_before_tax,986599267177,DHG_FY2025,10,Tổng lợi nhuận kế toán trước thuế (50=30+40),50,agents agree
+DHG,FY2025,net_profit_parent,852354107582,DHG_FY2025,10,Lợi nhuận sau thuế thu nhập doanh nghiệp (60=50-51-52),60,agents agree
+DHG,FY2025,cash_and_deposits,2153895664996,DHG_FY2025,7,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+DHG,FY2025,trade_receivables,615182622035,DHG_FY2025,7,Phải thu ngắn hạn của khách hàng,131,agents agree
+DHG,FY2025,inventory,1024618562192,DHG_FY2025,7,Hàng tồn kho,140,agents agree
+DHG,FY2025,total_assets,5173881628997,DHG_FY2025,8,TỔNG CỘNG TÀI SẢN (270=100+200),270,manually confirmed
+DHG,FY2025,trade_payables,391630655164,DHG_FY2025,9,Phải trả người bán ngắn hạn,311,agents agree
+DHG,FY2025,total_debt,0,DHG_FY2025,9,Vay ngắn hạn,320,agents agree
+DHG,FY2025,equity,4137265175952,DHG_FY2025,9,VỐN CHỦ SỞ HỮU,400,agents agree
+DHG,FY2025,depreciation_amortization,119007964694,DHG_FY2025,11,Khấu hao tài sản cố định và bất động sản đầu tư,02,manually confirmed
+DHG,FY2025,operating_cash_flow,1212967705385,DHG_FY2025,11,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+DHG,FY2025,capex,31136402852,DHG_FY2025,11,"Tiền chi mua sắm, xây dựng tài sản cố định và các tài sản dài hạn khác",21,agents agree
+DHG,FY2024,net_revenue,4884867655092,DHG_FY2025,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ (10=01-02),10,agents agree
+DHG,FY2024,cogs,2747101521942,DHG_FY2025,10,Giá vốn hàng bán,11,agents agree
+DHG,FY2024,selling_admin_expense,1217490517851,DHG_FY2025,10,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+DHG,FY2024,profit_before_tax,904484566816,DHG_FY2025,10,Tổng lợi nhuận kế toán trước thuế (50=30+40),50,agents agree
+DHG,FY2024,net_profit_parent,778920119960,DHG_FY2025,10,Lợi nhuận sau thuế thu nhập doanh nghiệp (60=50-51-52),60,agents agree
+DHG,FY2024,cash_and_deposits,2807857547612,DHG_FY2025,7,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+DHG,FY2024,trade_receivables,556907648937,DHG_FY2025,7,Phải thu ngắn hạn của khách hàng,131,agents agree
+DHG,FY2024,inventory,1115429265990,DHG_FY2025,7,Hàng tồn kho,140,agents agree
+DHG,FY2024,total_assets,5959243276265,DHG_FY2025,8,TỔNG CỘNG TÀI SẢN (270=100+200),270,agents agree
+DHG,FY2024,trade_payables,167297346734,DHG_FY2025,9,Phải trả người bán ngắn hạn,311,agents agree
+DHG,FY2024,total_debt,649913916414,DHG_FY2025,9,Vay ngắn hạn,320,agents agree
+DHG,FY2024,equity,4094755097969,DHG_FY2025,9,VỐN CHỦ SỞ HỮU,400,agents agree
+DHG,FY2024,depreciation_amortization,169695469422,DHG_FY2025,11,Khấu hao tài sản cố định và bất động sản đầu tư,02,agents agree
+DHG,FY2024,operating_cash_flow,1317583405328,DHG_FY2025,11,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+DHG,FY2024,capex,88704714502,DHG_FY2025,11,"Tiền chi mua sắm, xây dựng tài sản cố định và các tài sản dài hạn khác",21,agents agree
+DHG,FY2023,net_revenue,5015395040721,DHG_FY2024,11,Doanh thu thuần về bán hàng,10,agents agree
+DHG,FY2023,cogs,2671849997386,DHG_FY2024,11,Giá vốn hàng bán,11,agents agree
+DHG,FY2023,selling_admin_expense,1291263643767,DHG_FY2024,11,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,manually confirmed
+DHG,FY2023,profit_before_tax,1159174385084,DHG_FY2024,11,Tổng lợi nhuận kế toán trước thuế,50,agents agree
+DHG,FY2023,net_profit_parent,1050662658695,DHG_FY2024,11,Lợi nhuận thuần sau thuế thu nhập doanh nghiệp,60,agents agree
+DHG,FY2023,cash_and_deposits,2324134026358,DHG_FY2024,9,Tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+DHG,FY2023,trade_receivables,564316568263,DHG_FY2024,9,Phải thu ngắn hạn của khách hàng,131,agents agree
+DHG,FY2023,inventory,1534636314655,DHG_FY2024,9,Hàng tồn kho,140,agents agree
+DHG,FY2023,total_assets,6110474220572,DHG_FY2024,9,TỔNG CỘNG TÀI SẢN,270,agents agree
+DHG,FY2023,trade_payables,217976497330,DHG_FY2024,10,Phải trả người bán ngắn hạn,311,agents agree
+DHG,FY2023,total_debt,572164547560,DHG_FY2024,10,Vay ngắn hạn,320,agents agree
+DHG,FY2023,equity,4852934674270,DHG_FY2024,10,VỐN CHỦ SỞ HỮU,400,agents agree
+DHG,FY2023,depreciation_amortization,88703980639,DHG_FY2024,12,Khấu hao và hao mòn tài sản cố định (“TSCĐ”) và bất động sản đầu tư,02,agents agree
+DHG,FY2023,operating_cash_flow,240171214767,DHG_FY2024,12,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+DHG,FY2023,capex,486342533930,DHG_FY2024,12,"Tiền chi để mua sắm, xây dựng TSCĐ và tài sản dài hạn khác",21,agents agree
+DHG,9M2026,net_revenue,3584485515609,DHG_Q3_2026,6,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+DHG,9M2026,net_profit_parent,712841044401,DHG_Q3_2026,6,Lợi nhuận sau thuế thu nhập doanh nghiệp,60,agents agree
+DHG,9M2025,net_revenue,3524490878538,DHG_Q3_2026,6,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+DHG,9M2025,net_profit_parent,712778990012,DHG_Q3_2026,6,Lợi nhuận sau thuế thu nhập doanh nghiệp,60,agents agree
+IMP,FY2025,net_revenue,2441085482086,IMP_FY2025,13,Doanh thu thuần về bán hàng,10,agents agree
+IMP,FY2025,cogs,1439521365889,IMP_FY2025,13,Giá vốn hàng bán,11,agents agree
+IMP,FY2025,selling_admin_expense,539128668606,IMP_FY2025,13,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+IMP,FY2025,profit_before_tax,446247738093,IMP_FY2025,13,Lợi nhuận kế toán trước thuế,50,agents agree
+IMP,FY2025,net_profit_parent,349138023396,IMP_FY2025,13,Lợi nhuận thuần sau thuế TNDN,60,agents agree
+IMP,FY2025,cash_and_deposits,401295507867,IMP_FY2025,10,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+IMP,FY2025,trade_receivables,327745841927,IMP_FY2025,10,Phải thu của khách hàng,131,agents agree
+IMP,FY2025,inventory,677715255584,IMP_FY2025,10,Hàng tồn kho,140,agents agree
+IMP,FY2025,total_assets,2782634485220,IMP_FY2025,11,TỔNG TÀI SẢN,270,agents agree
+IMP,FY2025,trade_payables,80782812173,IMP_FY2025,12,Phải trả người bán,311,manually confirmed
+IMP,FY2025,total_debt,212779232151,IMP_FY2025,12,Vay ngắn hạn + Vay dài hạn,320+338,agents agree
+IMP,FY2025,equity,2306522178891,IMP_FY2025,12,VỐN CHỦ SỞ HỮU,400,agents agree
+IMP,FY2025,depreciation_amortization,104717914773,IMP_FY2025,14,Khấu hao và phân bổ,02,agents agree
+IMP,FY2025,operating_cash_flow,54171220017,IMP_FY2025,14,Lưu chuyển tiền thuần từ các hoạt động kinh doanh,20,agents agree
+IMP,FY2025,capex,26878929585,IMP_FY2025,14,Tiền chi mua sắm tài sản cố định,21,manually confirmed
+IMP,FY2024,net_revenue,2205119938413,IMP_FY2025,13,Doanh thu thuần về bán hàng,10,agents agree
+IMP,FY2024,cogs,1349562785723,IMP_FY2025,13,Giá vốn hàng bán,11,agents agree
+IMP,FY2024,selling_admin_expense,440398921443,IMP_FY2025,13,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+IMP,FY2024,profit_before_tax,404192934555,IMP_FY2025,13,Lợi nhuận kế toán trước thuế,50,agents agree
+IMP,FY2024,net_profit_parent,320862393082,IMP_FY2025,13,Lợi nhuận thuần sau thuế TNDN,60,agents agree
+IMP,FY2024,cash_and_deposits,303983318837,IMP_FY2025,10,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+IMP,FY2024,trade_receivables,338511953567,IMP_FY2025,10,Phải thu của khách hàng,131,agents agree
+IMP,FY2024,inventory,705082185428,IMP_FY2025,10,Hàng tồn kho,140,agents agree
+IMP,FY2024,total_assets,2504776666933,IMP_FY2025,11,TỔNG TÀI SẢN,270,agents agree
+IMP,FY2024,trade_payables,77043981904,IMP_FY2025,12,Phải trả người bán,311,agents agree
+IMP,FY2024,total_debt,86121678048,IMP_FY2025,12,Vay ngắn hạn + Vay dài hạn,320+338,agents agree
+IMP,FY2024,equity,2183119168600,IMP_FY2025,12,VỐN CHỦ SỞ HỮU,400,agents agree
+IMP,FY2024,depreciation_amortization,105636226909,IMP_FY2025,14,Khấu hao và phân bổ,02,manually confirmed
+IMP,FY2024,operating_cash_flow,216267565018,IMP_FY2025,14,Lưu chuyển tiền thuần từ các hoạt động kinh doanh,20,agents agree
+IMP,FY2024,capex,96770733614,IMP_FY2025,14,Tiền chi mua sắm tài sản cố định,21,agents agree
+IMP,FY2023,net_revenue,1994036910377,IMP_FY2024,12,Doanh thu thuần về bán hàng,10,manually confirmed
+IMP,FY2023,cogs,1183501179178,IMP_FY2024,12,Giá vốn hàng bán,11,agents agree
+IMP,FY2023,selling_admin_expense,429488777895,IMP_FY2024,12,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+IMP,FY2023,profit_before_tax,377272934101,IMP_FY2024,12,Lợi nhuận kế toán trước thuế,50,manually confirmed
+IMP,FY2023,net_profit_parent,299556005542,IMP_FY2024,12,Lợi nhuận thuần sau thuế TNDN,60,agents agree
+IMP,FY2023,cash_and_deposits,199200569241,IMP_FY2024,9,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+IMP,FY2023,trade_receivables,256814120627,IMP_FY2024,9,Phải thu của khách hàng,131,agents agree
+IMP,FY2023,inventory,699445523731,IMP_FY2024,9,Hàng tồn kho,140,agents agree
+IMP,FY2023,total_assets,2392615157119,IMP_FY2024,10,TỔNG TÀI SẢN,270,agents agree
+IMP,FY2023,trade_payables,70504681886,IMP_FY2024,11,Phải trả người bán,311,agents agree
+IMP,FY2023,total_debt,49421829063,IMP_FY2024,11,Vay ngắn hạn + Vay dài hạn,320+338,agents agree
+IMP,FY2023,equity,2084578943585,IMP_FY2024,11,VỐN CHỦ SỞ HỮU,400,agents agree
+IMP,FY2023,depreciation_amortization,82642281566,IMP_FY2024,13,Khấu hao và phân bổ,02,manually confirmed
+IMP,FY2023,operating_cash_flow,-39534839624,IMP_FY2024,13,Lưu chuyển tiền thuần từ các hoạt động kinh doanh,20,agents agree
+IMP,FY2023,capex,63529641231,IMP_FY2024,13,Tiền chi mua sắm tài sản cố định,21,manually confirmed
+IMP,9M2026,net_revenue,1652090382216,IMP_Q3_2026,9,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+IMP,9M2026,net_profit_parent,259910736331,IMP_Q3_2026,9,Lợi nhuận sau thuế TNDN,60,agents agree
+IMP,9M2025,net_revenue,1800306470770,IMP_Q3_2026,9,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+IMP,9M2025,net_profit_parent,241648454978,IMP_Q3_2026,9,Lợi nhuận sau thuế TNDN,60,manually confirmed
+TRA,FY2025,net_revenue,2657210307728,TRA_FY2025,11,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+TRA,FY2025,cogs,1233264072522,TRA_FY2025,11,Giá vốn hàng bán và dịch vụ cung cấp,11,agents agree
+TRA,FY2025,selling_admin_expense,1100026444393,TRA_FY2025,11,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+TRA,FY2025,profit_before_tax,347552240575,TRA_FY2025,11,Tổng lợi nhuận kế toán trước thuế,50,manually confirmed
+TRA,FY2025,net_profit_parent,249654508066,TRA_FY2025,12,Lợi nhuận sau thuế của công ty mẹ,61,agents agree
+TRA,FY2025,cash_and_deposits,695464110880,TRA_FY2025,8,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+TRA,FY2025,trade_receivables,354270646864,TRA_FY2025,8,Phải thu ngắn hạn của khách hàng,131,manually confirmed
+TRA,FY2025,inventory,562573892788,TRA_FY2025,8,Hàng tồn kho,140,agents agree
+TRA,FY2025,total_assets,2322602816583,TRA_FY2025,9,TỔNG CỘNG TÀI SẢN,270,agents agree
+TRA,FY2025,trade_payables,257463443500,TRA_FY2025,10,Phải trả người bán ngắn hạn,311,agents agree
+TRA,FY2025,total_debt,136159627228,TRA_FY2025,10,Vay và nợ thuê tài chính ngắn hạn + Vay và nợ thuê tài chính dài hạn,320+338,manually confirmed
+TRA,FY2025,equity,1686286252079,TRA_FY2025,10,VỐN CHỦ SỞ HỮU,400,agents agree
+TRA,FY2025,depreciation_amortization,93615191033,TRA_FY2025,13,"Khấu hao tài sản cố định hữu hình, hao mòn tài sản cố định vô hình và phân bổ tiền thuê đất trả trước dài hạn",02,manually confirmed
+TRA,FY2025,operating_cash_flow,282965221133,TRA_FY2025,13,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+TRA,FY2025,capex,109486910858,TRA_FY2025,13,"Tiền chi để mua sắm, xây dựng tài sản cố định và tài sản dài hạn khác",21,agents agree
+TRA,FY2024,net_revenue,2347221139848,TRA_FY2025,11,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+TRA,FY2024,cogs,1110765054153,TRA_FY2025,11,Giá vốn hàng bán và dịch vụ cung cấp,11,agents agree
+TRA,FY2024,selling_admin_expense,930000813007,TRA_FY2025,11,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+TRA,FY2024,profit_before_tax,324640661378,TRA_FY2025,11,Tổng lợi nhuận kế toán trước thuế,50,manually confirmed
+TRA,FY2024,net_profit_parent,239017360612,TRA_FY2025,12,Lợi nhuận sau thuế của công ty mẹ,61,agents agree
+TRA,FY2024,cash_and_deposits,720083004669,TRA_FY2025,8,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+TRA,FY2024,trade_receivables,245951691748,TRA_FY2025,8,Phải thu ngắn hạn của khách hàng,131,agents agree
+TRA,FY2024,inventory,549326080748,TRA_FY2025,8,Hàng tồn kho,140,agents agree
+TRA,FY2024,total_assets,2168910960793,TRA_FY2025,9,TỔNG CỘNG TÀI SẢN,270,agents agree
+TRA,FY2024,trade_payables,180756889251,TRA_FY2025,10,Phải trả người bán ngắn hạn,311,agents agree
+TRA,FY2024,total_debt,189908590601,TRA_FY2025,10,Vay và nợ thuê tài chính ngắn hạn + Vay và nợ thuê tài chính dài hạn,320+338,agents agree
+TRA,FY2024,equity,1532699671834,TRA_FY2025,10,VỐN CHỦ SỞ HỮU,400,agents agree
+TRA,FY2024,depreciation_amortization,91408482495,TRA_FY2025,13,"Khấu hao tài sản cố định hữu hình, hao mòn tài sản cố định vô hình và phân bổ tiền thuê đất trả trước dài hạn",02,agents agree
+TRA,FY2024,operating_cash_flow,159717328931,TRA_FY2025,13,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+TRA,FY2024,capex,86671273833,TRA_FY2025,13,"Tiền chi để mua sắm, xây dựng tài sản cố định và tài sản dài hạn khác",21,agents agree
+TRA,FY2023,net_revenue,2299235459009,TRA_FY2024,10,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+TRA,FY2023,cogs,1054301295262,TRA_FY2024,10,Giá vốn hàng bán và dịch vụ cung cấp,11,agents agree
+TRA,FY2023,selling_admin_expense,911561308536,TRA_FY2024,10,Chi phí bán hàng + Chi phí quản lý doanh nghiệp,25+26,agents agree
+TRA,FY2023,profit_before_tax,360667618755,TRA_FY2024,10,Tổng lợi nhuận kế toán trước thuế,50,agents agree
+TRA,FY2023,net_profit_parent,263248297789,TRA_FY2024,11,Lợi nhuận sau thuế của công ty mẹ,61,agents agree
+TRA,FY2023,cash_and_deposits,772113502006,TRA_FY2024,8,Tiền và các khoản tương đương tiền + Đầu tư nắm giữ đến ngày đáo hạn,110+123,agents agree
+TRA,FY2023,trade_receivables,216114816916,TRA_FY2024,8,Phải thu ngắn hạn của khách hàng,131,agents agree
+TRA,FY2023,inventory,467898029137,TRA_FY2024,8,Hàng tồn kho,140,agents agree
+TRA,FY2023,total_assets,2123900644209,TRA_FY2024,8,TỔNG CỘNG TÀI SẢN,270,agents agree
+TRA,FY2023,trade_payables,144122184789,TRA_FY2024,9,Phải trả người bán ngắn hạn,311,agents agree
+TRA,FY2023,total_debt,167967756063,TRA_FY2024,9,Vay ngắn hạn,320+338,agents agree
+TRA,FY2023,equity,1489054787015,TRA_FY2024,9,VỐN CHỦ SỞ HỮU,400,agents agree
+TRA,FY2023,depreciation_amortization,94498870704,TRA_FY2024,12,"Khấu hao tài sản cố định hữu hình, hao mòn tài sản cố định vô hình và phân bổ tiền thuê đất trả trước dài hạn",02,agents agree
+TRA,FY2023,operating_cash_flow,287974736696,TRA_FY2024,12,Lưu chuyển tiền thuần từ hoạt động kinh doanh,20,agents agree
+TRA,FY2023,capex,100529642315,TRA_FY2024,12,"Tiền chi để mua sắm, xây dựng tài sản cố định và tài sản dài hạn khác",21,agents agree
+TRA,9M2026,net_revenue,2067547373159,TRA_Q3_2026,1,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+TRA,9M2026,net_profit_parent,178692353482,TRA_Q3_2026,1,Lợi nhuận sau thuế của công ty mẹ,61,agents agree
+TRA,9M2025,net_revenue,1935840361668,TRA_Q3_2026,1,Doanh thu thuần về bán hàng và cung cấp dịch vụ,10,agents agree
+TRA,9M2025,net_profit_parent,178901434942,TRA_Q3_2026,1,Lợi nhuận sau thuế của công ty mẹ,61,agents agree
+DBD,FY2025,share_of_associates,12280174884,DBD_FY2025,10,Phần lãi từ công ty liên kết,24,agents agree
+DBD,FY2024,share_of_associates,27063089931,DBD_FY2025,10,Phần lãi từ công ty liên kết,24,agents agree
+DBD,FY2023,share_of_associates,28704019669,DBD_FY2024,10,Phần lãi trong công ty liên kết,24,agents agree
+DBD,9M2026,share_of_associates,28663657967,DBD_Q3_2026,6,"Phần lãi trong công ty liên kết, liên doanh",27,agents agree
+DBD,9M2025,share_of_associates,3149956573,DBD_Q3_2026,6,"Phần lãi trong công ty liên kết, liên doanh",27,agents agree
+TRA,FY2025,minority_interest,133474749304,TRA_FY2025,10,Lợi ích của cổ đông không kiểm soát,429,agents agree
+TRA,FY2024,minority_interest,113322181092,TRA_FY2025,10,Lợi ích của cổ đông không kiểm soát,429,agents agree
+TRA,FY2023,minority_interest,109730385704,TRA_FY2024,9,Lợi ích của cổ đông không kiểm soát,429,agents agree

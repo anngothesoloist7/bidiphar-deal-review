@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+.env
+# Company filings are not redistributed; data/sources.csv holds the links.
+data/raw/
+data/pages/
+data/facts.db
+PLAN.md
+application/

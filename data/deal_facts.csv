@@ -1,0 +1,40 @@
+fact,value,unit,source_file,page,note
+placement_status,Rejected by shareholders on 25 Apr 2026,,DBD_AGM2026_minutes.pdf,8,Item 8 "Khong thong qua"
+votes_for,37954545,shares,DBD_AGM2026_minutes.pdf,8,49.2361% of votes
+votes_against,38698924,shares,DBD_AGM2026_minutes.pdf,8,50.2017% of votes
+votes_no_opinion,433371,shares,DBD_AGM2026_minutes.pdf,8,0.5622% of votes
+objection_state_shareholder,"Would dilute the state holding; same plan submitted three years running without being carried out; issue to existing shareholders instead",,DBD_AGM2026_minutes.pdf,5,Discussion item 3
+objection_foreign_shareholder,"Agreed with the state shareholder; a placement should be considered only with a suitable investor who contributes to growth",,DBD_AGM2026_minutes.pdf,5,Discussion item 4
+earlier_approvals,"21 Apr 2023; 27 Apr 2024; 26 Apr 2025",,DBD_placement_proposal_2026.pdf,1,Approved in each year but never carried out
+shares_outstanding,94489262,shares,DBD_placement_proposal_2026.pdf,1,Excludes 40085 treasury shares
+shares_offered,23300000,shares,DBD_placement_proposal_2026.pdf,1,
+minimum_price,50000,VND per share,DBD_placement_proposal_2026.pdf,2,
+maximum_investors,5,investors,DBD_placement_proposal_2026.pdf,2,Professional securities investors
+lock_up,1,year,DBD_placement_proposal_2026.pdf,2,Transfers between professional investors are exempt
+expected_proceeds,1165000000000,VND,DBD_placement_proposal_2026.pdf,3,At the minimum price
+use_small_volume_sterile_plant,840000000000,VND,DBD_placement_proposal_2026.pdf,3,Total budget; first priority
+use_osd_non_betalactam_plant,870000000000,VND,DBD_placement_proposal_2026.pdf,3,Total budget; second priority
+approval_threshold,65% for share class and total number of shares; otherwise above 50%,,DBD_charter_proposal_2026.pdf,28,Article 21; whether a placement needs 65% must be confirmed by counsel
+holder_state_fund,12485606,shares,DBD_governance_2025.pdf,20,Binh Dinh Development Investment Fund; 13.21% at 31 Dec 2025
+holder_kwe,10542550,shares,DBD_KWE_ownership_Jun2026.pdf,2,KWE Beteiligungen AG (Switzerland); 11.16% after buying 268000 shares on 22 Jun 2026
+state_fund_loan,148000000000,VND,DBD_FY2025.pdf,31,Long-term loan from the Gia Lai (formerly Binh Dinh) Development Investment Fund for the Nhon Hoi plant; the same fund is the largest disclosed shareholder
+state_fund_loan_rate,5.5% to 7.0%,per year,DBD_FY2025.pdf,31,Bank working capital loans: 4.7% and 6.6%
+high_tech_plant_in_progress,503589550775,VND,DBD_FY2025.pdf,27,Up from 158721743664 a year earlier
+delivery_record,Shareholders said EU-GMP for the cancer injectables plant had slipped for years and revenue plans were missed; management accepted that targets were not met,,DBD_AGM2026_minutes.pdf,6,Discussion items 5 to 7
+osd_plant_status,"Approved in 2024, planned to operate from 2029; a shareholder said construction had not started",,DBD_AGM2026_minutes.pdf,6,Discussion item 9
+dividend_2025,2000,VND per share,DBD_AGM2026_resolution.pdf,1,20% of par in cash
+cash_flow_9m_2026,-9310175942,VND,DBD_Q3_2026.pdf,7,Net cash from operating activities; nine months to Sep 2026
+cash_flow_9m_2025,401693848345,VND,DBD_Q3_2026.pdf,7,Net cash from operating activities; nine months to Sep 2025
+inventory_build_9m_2026,112786894008,VND,DBD_Q3_2026.pdf,7,Cash absorbed by inventory; nine months to Sep 2026
+plant_spent_sep_2026,614589713930,VND,DBD_Q3_2026.pdf,22,Construction in progress at the Nhon Hoi high-tech plant
+plant_location,"The VND 840bn sterile plant was approved in Aug 2023 for lot A3.03 in the Nhon Hoi industrial park; treated as the plant under construction there",,https://cafef.vn/bidiphar-dbd-duoc-chap-thuan-dau-tu-du-an-nha-may-san-xuat-thuoc-vo-trung-the-tich-nho-188230818101935738.chn,,Inference from location and size; confirm with the company
+debt_sep_2026,395028098072,VND,DBD_Q3_2026.pdf,24,Up from 175214775628 at 31 Dec 2025
+state_fund_loan_sep_2026,136000000000,VND,DBD_Q3_2026.pdf,24,120bn long-term plus 16bn due within a year
+bad_debt_dong_nam,45131856249,VND,DBD_Q3_2026.pdf,17,Same balance at 31 Dec 2025 and 30 Sep 2026; fully provided for (page 18)
+bad_debt_kien_tao,11539449445,VND,DBD_Q3_2026.pdf,17,Same balance at both dates; fully provided for (page 18)
+inventory_sep_2026,485790378423,VND,DBD_Q3_2026.pdf,4,Net inventory at 30 Sep 2026
+cogs_9m_2026,741689619547,VND,DBD_Q3_2026.pdf,6,Cost of goods sold; nine months to Sep 2026
+hospital_sales_9m_2026,903000000000,VND,DBD_newsletter_Q3_2026.pdf,7,"Of 1380bn total; 900bn a year earlier. Pharmacy 445bn, against 408bn"
+rights_price_comment,"The same speaker who raised state dilution said a rights issue would only need to be priced slightly above VND 10,000",,DBD_AGM2026_minutes_EN.pdf,7,Discussion item 13
+imp_offer_price,57400,VND per share,https://vneconomy.vn/lian-sgp-da-mua-6787-von-tai-imp-voi-gia-57400-dongco-phieu.htm,,Livzon subsidiary Lian SGP; reached 67.87%; press report
+bad_debt_total,56671305694,VND,DBD_Q3_2026.pdf,17,Sum of the Dong Nam and Kien Tao balances

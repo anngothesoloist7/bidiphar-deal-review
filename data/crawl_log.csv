@@ -1,0 +1,596 @@
+company,url,status,seconds
+DBD,https://bidiphar.com/nha-dau-tu/,200,1.4
+DBD,https://bidiphar.com/nghi-quyet-dhdcd-thuong-nien-nam-2026/,200,1.5
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/,200,0.9
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/,200,0.8
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-thuong-nien-bao-cao-quan-tri/,200,0.9
+DBD,https://bidiphar.com/category/quan-he-co-dong/nghi-quyet-dhdcd/,200,0.7
+DBD,https://bidiphar.com/category/quan-he-co-dong/nghi-quyet-quyet-dinh-hdqt/,200,0.7
+DBD,https://bidiphar.com/category/quan-he-co-dong/dieu-le-hoat-dong/,200,0.7
+DBD,https://bidiphar.com/category/quan-he-co-dong/quy-che-quan-tri/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/quy-che-cong-bo-thong-tin/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/ban-tin-nha-dau-tu/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/tai-lieu-gioi-thieu-doanh-nghiep/,200,0.3
+DBD,https://bidiphar.com/thong-tin-lien-he-co-dong/,200,0.4
+DBD,https://bidiphar.com/giai-trinh-bctc-hop-nhat-quy-3-nam-2026-chenh-lech-tu-10-tro-len-so-voi-cung-ky/,200,0.4
+DBD,https://bidiphar.com/en/category/shareholder-relations/shareholder-announcement/,200,0.5
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-2-nam-2026/,200,0.4
+DBD,https://bidiphar.com/nghi-quyet-ve-thong-qua-tra-co-tuc-nam-2025-bang-tien-mat-cho-co-dong-hien-huu-va-ngay-dang-cuoi-cung-de-lap-danh-sach-co-dong-thuc-hien-quyen-nhan-co-tuc-nam-2025-bang-tien-mat/,200,0.4
+DBD,https://bidiphar.com/kwe-beteiligungen-ag-bao-cao-ve-thay-doi-so-huu-cua-co-dong-lon-3/,200,3.9
+DBD,https://bidiphar.com/nghi-quyet-ve-viec-lua-chon-don-vi-kiem-toan-bao-cao-tai-chinh-nam-2026/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/2/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/3/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/20/,200,0.5
+DBD,https://bidiphar.com/en/category/shareholder-relations/financial-report/,200,0.5
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-3-nam-2026/,200,0.5
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-3-nam-2026/,200,0.5
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-giua-nien-do-cho-ky-sau-thang-ket-thuc-ngay-30-thang-6-nam-2026/,200,0.5
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-giua-nien-do-cho-ky-sau-thang-ket-thuc-ngay-30-thang-6-nam-2026/,200,0.7
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-2-nam-2026/,200,0.7
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-2-nam-2026-2/,200,0.7
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-1-nam-2026/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-1-nam-2026/,200,0.9
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-nam-2025-sau-kiem-toan/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-nam-2025-sau-kiem-toan/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-4-nam-2025/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-4-nam-2025/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-3-nam-2025/,200,0.9
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-3-nam-2025/,200,0.9
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-ban-nien-2025-sau-kiem-toan/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-ban-nien-2025-sau-kiem-toan/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-2-nam-2025/,200,0.8
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-2-nam-2025/,200,0.8
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/2/,200,0.7
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/3/,200,0.6
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/10/,200,0.7
+DBD,https://bidiphar.com/en/category/shareholder-relations/annual-report/,200,0.5
+DBD,https://bidiphar.com/cong-bo-thong-tin-bao-cao-tinh-hinh-quan-tri-cong-ty-niem-yet-nam-2020/,200,3.4
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-thuong-nien-bao-cao-quan-tri/page/2/,200,0.6
+DBD,https://bidiphar.com/nghi-quyet-dai-hoi-dong-co-dong-thuong-nien-nam-2023/,200,3.8
+DBD,https://bidiphar.com/nghi-quyet-dai-hoi-dong-co-dong-thuong-nien-2021/,200,3.7
+DBD,https://bidiphar.com/tai-lieu-dai-hoi-dong-co-dong-thuong-nien-nam-2019/,200,3.7
+DBD,https://bidiphar.com/bien-ban-dai-hoi-dong-co-dong-thuong-nien-nam-2019/,200,3.9
+DBD,https://bidiphar.com/category/quan-he-co-dong/nghi-quyet-dhdcd/page/2/,200,0.6
+DBD,https://bidiphar.com/nghi-quyet-cua-hdqt-ve-viec-lua-chon-don-vi-kiem-toan-bao-cao-tai-chinh-nam-2025/,200,4.2
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hdqt-v-v-bau-chu-tich-hdqt-mien-nhiem-va-bau-uy-ban-kiem-toan/,200,3.4
+DBD,https://bidiphar.com/category/quan-he-co-dong/nghi-quyet-quyet-dinh-hdqt/page/2/,200,4.0
+DBD,https://bidiphar.com/category/quan-he-co-dong/nghi-quyet-quyet-dinh-hdqt/page/3/,200,3.9
+DBD,https://bidiphar.com/quy-che-cong-bo-thong-tin-cong-ty-co-phan-duoc-trang-thiet-bi-y-te-binh-dinh-bidiphar/,200,4.2
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-3-nam-2026/,200,0.8
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-1-nam-2026/,200,0.9
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-4-nam-2025/,200,0.9
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-3-nam-2025/,200,0.9
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-2-nam-2025/,200,0.9
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-1-nam-2025/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-4-nam-2024/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-3-nam-2024/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-2-nam-2024/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-1-nam-2024/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-4-nam-2023/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-3-nam-2023/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-2-nam-2023/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-1-nam-2023/,not visited,0
+DBD,https://bidiphar.com/ban-tin-nha-dau-tu-quy-4-nam-2022/,not visited,0
+DBD,https://bidiphar.com/en/investors/,not visited,0
+DBD,https://bidiphar.com/en/resolution-regarding-the-approval-of-the-2025-cash-dividend-payment-to-existing-shareholders-and-the-record-date-for-determining-the-list-of-shareholders-entitled-to-receive-the-2025-cash-dividend/,not visited,0
+DBD,https://bidiphar.com/en/kwe-beteiligungen-ag-report-on-changes-in-ownership-of-a-major-shareholder/,not visited,0
+DBD,https://bidiphar.com/en/resolution-on-the-selection-of-the-independent-auditor-for-the-2026-financial-statements/,not visited,0
+DBD,https://bidiphar.com/en/resolution-of-2026-annual-general-meeting-of-shareholders/,not visited,0
+DBD,https://bidiphar.com/en/minutes-of-2026-annual-general-meeting-of-shareholders/,not visited,0
+DBD,https://bidiphar.com/en/invitation-letter-and-documents-for-the-2026-annual-general-meeting-of-shareholders/,not visited,0
+DBD,https://bidiphar.com/en/category/shareholder-relations/shareholder-announcement/page/2/,not visited,0
+DBD,https://bidiphar.com/en/category/shareholder-relations/shareholder-announcement/page/3/,not visited,0
+DBD,https://bidiphar.com/en/category/shareholder-relations/shareholder-announcement/page/11/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-dinh-chinh-so-lieu-bao-cao-tinh-hinh-tai-chinh-rieng-q1-2026/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/4/,not visited,0
+DBD,https://bidiphar.com/giai-trinh-bao-cao-tai-chinh-hop-nhat-quy-3-2025-chenh-lech-tu-10-tro-len-so-voi-cung-ky/,not visited,0
+DBD,https://bidiphar.com/giai-trinh-bctc-rieng-hop-nhat-ban-nien-2025-chenh-lech-tu-10-tro-len-so-voi-cung-ky/,not visited,0
+DBD,https://bidiphar.com/giai-trinh-bctc-rieng-hop-nhat-quy-2-2025-chenh-lech-tu-10-tro-len-so-voi-cung-ky/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/5/,not visited,0
+DBD,https://bidiphar.com/bien-ban-kiem-phieu-ve-viec-lay-y-kien-co-dong-de-thong-qua-quyet-dinh-cua-dai-hoi-dong-co-dong/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-bao-cao-thuong-nien-2014/,not visited,0
+DBD,https://bidiphar.com/thong-bao-moi-hop-dai-hoi-co-dong-thanh-lap/,not visited,0
+DBD,https://bidiphar.com/nghi-quyet-dai-hoi-co-dong-thanh-lap-cong-ty-co-phan-duoc-trang-thiet-bi-y-te-binh-dinh-bidiphar/,not visited,0
+DBD,https://bidiphar.com/nghi-quyet-dai-hoi-dong-co-dong-cong-ty-co-phan-duoc-trang-thiet-bi-y-te-binh-dinh-bidiphar-duoc-thong-qua-duoi-hinh-thuc-lay-y-kien-bang-van-ban/,not visited,0
+DBD,https://bidiphar.com/phieu-yeu-cau-cap-nhat-thong-tin-co-dong/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/18/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/thong-bao-co-dong/page/19/,not visited,0
+DBD,https://bidiphar.com/en/consolidated-financial-statements-second-quarter-of-2026/,not visited,0
+DBD,https://bidiphar.com/en/bao-cao-tai-chinh-rieng-quy-2-nam-2026/,not visited,0
+DBD,https://bidiphar.com/en/q3-2025-consolidated-financial-statements/,not visited,0
+DBD,https://bidiphar.com/en/q3-2025-separate-financial-statements/,not visited,0
+DBD,https://bidiphar.com/en/q2-2025-consolidated-financial-statements/,not visited,0
+DBD,https://bidiphar.com/en/q2-2025-seperate-financial-statements/,not visited,0
+DBD,https://bidiphar.com/en/consolidated-financial-statements-for-9-months-of-2022/,not visited,0
+DBD,https://bidiphar.com/en/separate-financial-statements-9-months-of-2022/,not visited,0
+DBD,https://bidiphar.com/en/consolidated-financial-statements-for-the-third-quarter-of-2022/,not visited,0
+DBD,https://bidiphar.com/en/separate-financial-statement-q3-2022/,not visited,0
+DBD,https://bidiphar.com/giai-trinh-bao-cao-tai-chinh-rieng-va-hop-nhat-quy-1-nam-2025/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-1-nam-2025/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-1-nam-2025/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-nam-2024-sau-kiem-toan/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-nam-2024-sau-kiem-toan/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-4-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-4-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-3-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-3-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-ban-nien-2024-sau-soat-xet/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-ban-nien-2024-sau-soat-xet/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-2-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-2-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-1-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-1-nam-2024/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-nam-2023-sau-kiem-toan/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-nam-2023-sau-kiem-toan/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-4-nam-2023/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/4/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-4-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-3-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-3-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-ban-nien-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-ban-nien-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-2-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-2-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-1-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-1-nam-2023/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-nam-2022-da-kiem-toan/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-nam-2022-da-kiem-toan/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-nam-2022/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-nam-2022/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-4-nam-2022/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-quy-4-nam-2022/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-9-thang-nam-2022/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-rieng-9-thang-nam-2022/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-hop-nhat-quy-3-nam-2022/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/5/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-quy-ii-nam-2015/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-6-thang-dau-nam-2015-da-duoc-soat-xet/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-quy-i-nam-2015/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-da-duoc-kiem-toan-cho-ky-hoat-dong-tu-ngay-01-03-2014-den-ngay-31-12-2014/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-quy-4-nam-2014/,not visited,0
+DBD,https://bidiphar.com/bao-cao-tai-chinh-nam-2013/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/8/,not visited,0
+DBD,https://bidiphar.com/category/quan-he-co-dong/bao-cao-tai-chinh/page/9/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-bao-cao-tinh-hinh-quan-tri-cong-ty-niem-yet-6-thang-nam-2019/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-bao-cao-thuong-nien-nam-2018/,not visited,0
+DBD,https://bidiphar.com/nghi-quyet-dai-hoi-dong-co-dong-thuong-nien-2019/,not visited,0
+DBD,https://bidiphar.com/bidiphar-cong-bo-bien-ban-va-nghi-quyet-dai-hoi-dong-co-dong-thuong-nien-nam-2018/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-ve-viec-dieu-chinh-noi-dung-dau-tu-nha-may-san-xuat-duoc-pham-bidiphar-betalactam-tai-cong-ty-tnhh-bidiphar-betalactam/,not visited,0
+DBD,https://bidiphar.com/bidiphar-cong-bo-thong-tin-ve-bien-ban-va-nghi-quyet-dai-hoi-dong-co-dong-thuong-nien-nam-2017/,not visited,0
+DBD,https://bidiphar.com/bien-ban-va-nghi-quyet-dai-hoi-co-dong-thuong-nien-nam-2016-cong-ty-co-phan-duoc-trang-thiet-bi-y-te-binh-dinh-bidiphar/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hdqt-so-223-nq-hdqt-ve-ngay-dang-ky-cuoi-cung-de-thuc-hien-quyen-tham-du-dai-hoi-dong-co-dong-thuong-nien-2021-va-nhan-tam-ung-co-tuc-2020/,not visited,0
+DBD,https://bidiphar.com/nghi-quyet-hdqt-ve-viec-lua-chon-don-vi-kiem-toan-bctc-nam-2021/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-bien-ban-kiem-phieu-va-nghi-quyet-dhdcd-bat-thuong-bang-van-ban-nam-2019/,not visited,0
+DBD,https://bidiphar.com/chot-danh-sach-co-dong-thuc-hien-viec-lay-y-kien-co-dong-bang-van-ban-theo-nghi-quyet-hdqt/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-quyet-dinh-bo-nhiem-pho-tong-giam-doc-bidiphar/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-quyet-dinh-chon-cong-ty-kiem-toan-bctc-2019/,not visited,0
+DBD,https://bidiphar.com/bien-ban-kiem-phieu-va-nghi-quyet-dai-hoi-dong-co-dong-bat-thuong-bang-van-ban-nam-2018/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-ve-viec-dieu-chinh-du-an-dau-tu-nha-may-san-xuat-duoc-pham-cong-nghe-cao-cua-cty-tnhh-bidiphar-cong-nghe-cao/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-ve-viec-bo-sung-mot-so-chi-tieu-ke-hoach-kinh-doanh-hop-nhat-nam-2018-va-2019/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-ve-viec-dieu-chinh-noi-dung-dau-tu-nha-may-san-xuat-duoc-pham-bidiphar-cong-nghe-cao-tai-cong-ty-tnhh-bidiphar-cong-nghe-cao/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-ve-nghi-quyet-thong-qua-ke-hoach-dau-tu-nam-2018/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-ve-viec-thong-qua-ke-hoach-kinh-doanh-hop-nhat-nam-2018-va-nam-2019/,not visited,0
+DBD,https://bidiphar.com/cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-so-127-nq-hdqt-ngay-10-02-2017-ve-viec-thong-qua-phuong-an-phan-phoi-loi-nhuan-nam-2016/,not visited,0
+DBD,https://bidiphar.com/bidiphar-cong-bo-thong-tin-nghi-quyet-hoi-dong-quan-tri-so-130-nq-hdqt-ngay-10-02-2017-ve-viec-thong-qua-chi-tra-co-tuc-nam-2016/,not visited,0
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh,200,1.4
+DHG,https://dhgpharma.com.vn/vi/co-dong,200,1.5
+DHG,https://dhgpharma.com.vn/en/financial-statements,200,0.9
+DHG,https://dhgpharma.com.vn/vi/co-dong/10688-bao-cao-tai-chinh-quy-32026,200,2.5
+DHG,https://dhgpharma.com.vn/vi/co-dong/10636-bao-cao-tai-chinh-soat-xet-6-thang-2026,200,0.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/10619-bao-cao-tai-chinh-quy-22026,200,2.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/10555-bao-cao-tai-chinh-quy-12026,200,2.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/10533-bao-cao-tai-chinh-kiem-toan-nam-2025-va-giai-trinh-chenh-lech,200,0.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/10481-bao-cao-tai-chinh-quy-42025,200,2.3
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=0,200,0.5
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=1,200,0.6
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=2,200,0.6
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=3,200,0.6
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=14,200,0.5
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong,200,0.9
+DHG,https://dhgpharma.com.vn/vi/co-dong/10734-cong-bo-thong-tin-ve-nghi-quyet-hoi-dong-quan-tri-ngay-16122026,200,2.7
+DHG,https://dhgpharma.com.vn/vi/co-dong/10721-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-01122026,200,0.7
+DHG,https://dhgpharma.com.vn/vi/co-dong/10708-cbtt-ve-ngay-dkcc-tam-ung-co-tuc-dot-1-nam-2026,200,0.9
+DHG,https://dhgpharma.com.vn/vi/co-dong/10660-cbtt-bo-sung-va-dieu-chinh-cac-giao-dich-hop-dong-voi-chuc-co-lien-quan-nam-2026,200,0.9
+DHG,https://dhgpharma.com.vn/vi/co-dong/10659-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-15092026,200,0.9
+DHG,https://dhgpharma.com.vn/vi/co-dong/10648-cbtt-ve-ngay-dkcc-chi-tra-co-tuc-dot-cuoi-nam-2025,200,0.7
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=0,200,0.8
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=1,200,0.8
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=2,200,0.7
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=3,200,0.7
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=66,200,0.6
+DHG,https://dhgpharma.com.vn/en/investor-relations,200,1.1
+DHG,https://dhgpharma.com.vn/en/investor-relations/10688-dhg-pharma-financial-statements-q32026,200,0.8
+DHG,https://dhgpharma.com.vn/en/investor-relations/10636-dhg-pharma-reviewed-financial-statements-1h2026,200,0.8
+DHG,https://dhgpharma.com.vn/en/investor-relations/10619-dhg-pharma-financial-statements-q22026,200,0.4
+DHG,https://dhgpharma.com.vn/en/investor-relations/10555-dhg-pharma-financial-statements-q12026,200,2.8
+DHG,https://dhgpharma.com.vn/en/investor-relations/10533-audited-financial-statements-2025-and-explanation-changes,200,0.3
+DHG,https://dhgpharma.com.vn/en/investor-relations/10481-dhg-pharma-financial-statements-q42025,200,0.8
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=0,200,0.8
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=1,200,3.7
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=2,200,2.7
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=3,200,0.3
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=13,200,0.3
+DHG,https://dhgpharma.com.vn/shareholders,404,0.6
+DHG,https://dhgpharma.com.vn/vi/co-dong/10430-bao-cao-tai-chinh-quy-32025,200,0.5
+DHG,https://dhgpharma.com.vn/vi/co-dong/10364-bao-cao-tai-chinh-quy-22025,200,0.5
+DHG,https://dhgpharma.com.vn/vi/co-dong/10253-bao-cao-tai-chinh-kiem-toan-nam-2024-va-giai-trinh-chenh-lech,200,2.8
+DHG,https://dhgpharma.com.vn/vi/co-dong/10382-bao-cao-tai-chinh-soat-xet-6-thang-2025,200,3.0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10288-bao-cao-tai-chinh-quy-12025,200,2.9
+DHG,https://dhgpharma.com.vn/vi/co-dong/10209-bao-cao-tai-chinh-quy-42024,200,0.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/10094-bao-cao-tai-chinh-quy-32024,200,0.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/9691-bao-cao-tai-chinh-soat-xet-6-thang-2024,200,2.7
+DHG,https://dhgpharma.com.vn/vi/co-dong/9692-bao-cao-tai-chinh-quy-22024,200,0.6
+DHG,https://dhgpharma.com.vn/vi/co-dong/9693-bao-cao-tai-chinh-quy-12024,200,0.7
+DHG,https://dhgpharma.com.vn/vi/co-dong/9690-bao-cao-tai-chinh-kiem-toan-nam-2023,200,0.7
+DHG,https://dhgpharma.com.vn/vi/co-dong/9689-bao-cao-tai-chinh-quy-42023,200,0.5
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=4,200,0.6
+DHG,https://dhgpharma.com.vn/vi/co-dong/8999-bao-cao-tai-chinh-quy-32023,200,3.0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8998-bao-cao-tai-chinh-soat-xet-6-thang-2023,200,2.5
+DHG,https://dhgpharma.com.vn/vi/co-dong/8997-bao-cao-tai-chinh-quy-22023,200,0.6
+DHG,https://dhgpharma.com.vn/vi/co-dong/8996-bao-cao-tai-chinh-quy-12023,200,2.6
+DHG,https://dhgpharma.com.vn/vi/co-dong/8995-bao-cao-tai-chinh-kiem-toan-nam-2022-va-giai-trinh-chenh-lech,200,2.5
+DHG,https://dhgpharma.com.vn/vi/co-dong/8994-bao-cao-tai-chinh-quy-42022,200,0.2
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=5,200,0.2
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=14,200,1.4
+DHG,https://dhgpharma.com.vn/vi/co-dong/9798-bao-cao-tai-chinh-da-kiem-toan-2007,200,3.6
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=13,200,1.4
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=11,not visited,0
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=12,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10734-information-disclosure-bod-resolution-dated-16-dec-2026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10548-duong-link-bao-cao-thuong-nien-2025,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10487-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-28012026,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10721-information-disclosure-change-personnel-01122026,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10708-disclosure-record-date-first-advance-dividend-payment-2026,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10660-disclosure-addition-and-adjustment-transactions-and-contracts-related-parties-2026,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10659-information-disclosure-change-personnel-15092026,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10648-information-disclosure-record-date-2025-final-dividend-payment,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10456-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-17122025,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10612-cong-bo-thong-tin-ve-viec-xu-ly-vi-pham-ve-thue,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10608-cong-bo-thong-tin-ve-nghi-quyet-hdqt-ngay-29062026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10602-cbtt-ve-viec-ky-hop-dong-kiem-toan-bao-cao-tai-chinh-nam-2026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10598-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-05062026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10587-cbtt-ve-viec-thay-doi-noi-dung-dang-ky-doanh-nghiep,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10569-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-29042026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10561-cbtt-ve-ngay-dkcc-sua-doi-dieu-le-quy-che-noi-bo-quy-che-hoat-dong-hdqt,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10560-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-22042026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10539-cbtt-ve-bo-sung-tai-lieu-hop-dai-hoi-dong-co-dong-thuong-nien-2025,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10538-cbtt-ve-tai-lieu-hop-dai-hoi-dong-co-dong-thuong-nien-2025,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10537-cong-bo-thong-tin-nghi-quyet-hdqt-ngay-24032026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=4,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10536-cong-bo-ve-viec-khong-dap-ung-dieu-kien-cong-ty-dai-chung,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10500-cbtt-ve-ngay-dkcc-chuc-dhdcd-thuong-nien-2025,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10490-cong-bo-thong-tin-ve-viec-thay-doi-nhan-su-30012026,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10468-cbtt-ve-thay-doi-giay-chung-nhan-dang-ky-doanh-nghiep,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/10460-don-tu-nhiem-cua-thanh-vien-hdqt,not visited,0
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=5,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9288-thong-bao-giao-dich-co-phieu-co-lien-quan-cong-doan-cong-ty-cp-duoc-hau-giang,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9287-bao-cao-giao-co-dich-co-phieu-cua-ba-le-minh-hong-tong-giam-doc,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9286-thay-doi-giay-dang-ky-kinh-doanh-st-pharma-cong-ty-con,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9283-bao-cao-tai-chinh-nam-2013-cong-ty-me,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9282-thong-bao-giai-cong-ty-dhg-pp,not visited,0
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=65,not visited,0
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=63,not visited,0
+DHG,https://dhgpharma.com.vn/vi/thong-bao-co-dong?page=64,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10430-dhg-pharma-financial-statements-q32025,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10364-dhg-pharma-financial-statements-q22025,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10253-audited-financial-statements-2024-and-explanation-changes,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10382-dhg-pharma-reviewed-financial-statements-1h2025,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10288-dhg-pharma-financial-statements-q12025,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/10209-dhg-pharma-financial-statements-q42024,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-financial-statements-q32024,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-reviewed-financial-statements-1h2024,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-financial-statements-q22024,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-financial-statements-q12024,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/audited-financial-statements-2023,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-financial-statements-q42023,not visited,0
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=4,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-financial-statements-q32023,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/dhg-pharma-reviewed-financial-statements-1h2023,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/financial-statements-q22023,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/financial-statements-q12023,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/audited-financial-statements-2022-and-explanation-changes,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/financial-statements-q42022,not visited,0
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=5,not visited,0
+DHG,https://dhgpharma.com.vn/en/investor-relations/audited-consolidated-financial-statements-2010,not visited,0
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=12,not visited,0
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=10,not visited,0
+DHG,https://dhgpharma.com.vn/en/financial-statements?page=11,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8993-bao-cao-tai-chinh-quy-32022,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8992-bao-cao-tai-chinh-soat-xet-6-thang-2022hop-nhat-va-cong-ty-me,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8991-bao-cao-tai-chinh-quy-22022,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8990-bao-cao-tai-chinh-quy-12022,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8989-bao-cao-tai-chinh-kiem-toan-nam-2021,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8988-bao-cao-tai-chinh-quy-42021,not visited,0
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=6,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8987-bao-cao-tai-chinh-quy-32021,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8986-bao-cao-tai-chinh-soat-xet-6-thang-2021hop-nhat-va-cong-ty-me,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8985-bao-cao-tai-chinh-quy-22021,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8984-bao-cao-tai-chinh-quy-12021,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8983-bao-cao-tai-chinh-kiem-toan-nam-2020-va-giai-trinh-chenh-lech,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8982-bao-cao-tai-chinh-cong-ty-co-phan-duoc-hau-giang-nam-2020,not visited,0
+DHG,https://dhgpharma.com.vn/vi/bao-cao-tai-chinh?page=7,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8938-bao-cao-tai-chinh-2013-da-kiem-toan,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/8929-bao-cao-tai-chinh-cong-ty-me-va-hop-nhat-nam-2012-da-kiem-toan,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9794-bao-cao-tai-chinh-da-kiem-toan-cong-ty-me-va-hop-nhat-2011,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9795-bao-cao-tai-chinh-hop-nhat-2010-da-kiem-toan,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9796-bao-cao-tai-chinh-nam-2009-hop-nhat-va-cac-cong-ty-con-da-kiem-toan,not visited,0
+DHG,https://dhgpharma.com.vn/vi/co-dong/9797-bao-cao-tai-chinh-hop-nhat-bao-cao-tai-chinh-cua-dhg-va-6-cong-ty-con-2008,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh,200,1.5
+IMP,https://www.imexpharm.com/en-US/investors/financial-information,200,0.8
+IMP,https://www.imexpharm.com/nha-dau-tu,200,1.4
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-co-phieu-imp,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong,200,0.8
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty,200,0.8
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin,200,0.4
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-phan-tich,200,0.4
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien,200,0.5
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-3-va-9-thang-nam-2026,200,0.6
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=2,200,0.6
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=3,200,0.4
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=4,200,0.5
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=5,200,0.6
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=6,200,0.5
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=7,200,0.2
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=8,200,0.2
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=9,200,0.3
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=10,200,0.1
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=41,200,0.2
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh,200,0.1
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh,200,0.4
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung/bao-cao-thuong-nien,200,0.4
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung/bao-cao-ben-vung,200,0.4
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/bien-ban-nghi-quyet,200,0.5
+IMP,https://www.imexpharm.com/en-US/investors,200,1.4
+IMP,https://www.imexpharm.com/en-US/investors/imp-stock-information,200,0.3
+IMP,https://www.imexpharm.com/en-US/investors/investor-documents,200,0.3
+IMP,https://www.imexpharm.com/en-US/investors/agm,200,0.6
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance,200,0.6
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure,200,0.6
+IMP,https://www.imexpharm.com/en-US/investors/analyst-report,200,0.6
+IMP,https://www.imexpharm.com/en-US/investors/news-events,200,0.5
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-press-release-imexpharm-corporation-announces-3q2026-and-9m2026-business-results,200,0.6
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=2,200,0.7
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=3,200,0.7
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=4,200,0.7
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=5,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=6,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=7,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=8,200,0.8
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=9,200,0.8
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=10,200,0.8
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=21,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/investor-documents/annual-reports,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/investor-documents/sustainability-reports,200,0.9
+IMP,https://www.imexpharm.com/en-US/investors/agm/minutes-and-resolutions,200,0.9
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/9t2026-imexpharm-con-so-su-kien,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/thong-bao-su-kien-cong-bo-kqkd-quy-3-nam-2026,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/2q2026-imexpharm-con-so-va-su-kien,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/thong-bao-su-kien-cong-bo-kqkd-6-thang-dau-nam-2026,200,0.6
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung?pagenumber=2,200,0.6
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung?pagenumber=3,200,0.6
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-tai-lieu-dai-hoi-dong-co-dong-thuong-nien-nam-2026,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong?pagenumber=2,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong?pagenumber=3,200,0.7
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong?pagenumber=4,200,0.2
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong?pagenumber=5,200,0.2
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu,200,0.2
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty?pagenumber=12,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty/dieu-le-quy-che-quy-tac,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty/bao-cao-quan-tri,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/quan-tri-cong-ty/ban-cao-bach-1,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/cong-bo-thong-tin?pagenumber=71,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-phan-tich?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-phan-tich?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-phan-tich?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/thong-bao-su-kien-cong-bo-kqkd-quy-1-nam-2026,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/imp-thong-cao-bao-chi-dhdcd-2026,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/1q2026-imexpharm-con-so-va-su-kien,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien/q4-fy2025-imexpharm-con-so-su-kien,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/tin-tuc-su-kien?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-2-va-6-thang-nam-2026,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-1-nam-2026,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=1,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-4-va-nam-tai-chinh-2025,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-3-va-9-thang-dau-nam-2025,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/ket-qua-kinh-doanh-quy-2-va-6-thang-dau-nam-2025,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-1-2025,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imexpharm-con-so-va-su-kien-nam-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-ket-qua-kinh-doanh-quy-4-va-nam-tai-chinh-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-bao-su-kien-cong-bo-kqkd-quy-4-va-nam-tai-chinh-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imp-thong-bao-su-kien-cong-bo-kqkd-3q2024-cua-imexpharm,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/ket-qua-kinh-doanh-quy-3-va-9-thang-dau-nam-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/ket-qua-kinh-doanh-quy-2-va-6-thang-dau-nam-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh/imexpharm-1h2024-offline-analyst-meeting-invitation,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=11,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=12,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=13,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=14,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=15,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh/bao-cao-tai-chinh-qui-3-nam-2012-13112013-1117,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=40,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=36,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=37,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=38,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh?pagenumber=39,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/ket-qua-kinh-doanh?pagenumber=24,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/thong-tin-tai-chinh/bao-cao-tai-chinh?pagenumber=18,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung/bao-cao-thuong-nien?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/bien-ban-nghi-quyet?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/bien-ban-nghi-quyet?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/9m2026-imexpharm-facts-figures,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/imexpharm-3q2026-earnings-call-invitation,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/2q2026-imexpharm-facts-figures,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/imexpharm-1h2026-earnings-call-invitation,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/investor-documents?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/investor-documents?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm/documents/imp-documents-for-the-2026-annual-general-meeting-of-shareholders,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm/documents,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance/our-charter,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance/corporate-governance-reports,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/corporate-governance/prospectus-1,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/information-disclosure?pagenumber=31,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/analyst-report?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/imexpharm-1q2026-earnings-call-invitation,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/imp-press-release-2026-annual-general-meeting-of-shareholder,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/1q2026-imexpharm-facts-figures,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events/4q-fy2025-imexpharm-facts-figures,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/news-events?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-press-release-second-quarter-and-first-half-2026-results,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-press-release-imexpharm-corporation-announces-first-quarter-2026-results,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=1,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-press-release-imexpharm-corporation-announces-4q2025-and-fy2025-business-results,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-press-release-imexpharm-corporation-announces-3q2025-and-9m2025-business-results,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/Imexpharm-q2-2025-results,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/q1-2025-imexpharm-results,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imexpharm-facts-figures-2024,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/4q2024-and-fy2024-imexpharm-business-performance,not visited,0
+IMP,https://www.imexpharm.com/imp-thong-cao-bao-chi-ket-qua-kinh-doanh-quy-4-va-nam-tai-chinh-2024,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-imexpharm-4q2024-earnings-call-invitation,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imp-imexpharm-3q2024-earnings-call-invitation,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/q3-9m2024-imexpharm-business-performance,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/h1-2024-interim-imexpharm-performance,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/imexpharm-1h2024-offline-analyst-meeting-invitation-1,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements/imp-financial-statement-q2-2023,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements/imp-financial-statement-q1-2023,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=11,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=12,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=13,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=14,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=15,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/ban-tin-ir-quy-iii-nam-2016-09112016-1511-1,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/ban-tin-ir-thang-5-nam-2016-23062016-1703-1,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results/november-2012-investor-newsletter,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements/imp-financial-statement-q4-2022,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=20,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=16,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=17,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=18,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information?pagenumber=19,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/business-results?pagenumber=12,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=4,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=5,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=6,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=7,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=8,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=9,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/financial-information/financial-statements?pagenumber=10,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/investor-documents/annual-reports?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm/minutes-and-resolutions?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/en-US/investors/agm/minutes-and-resolutions?pagenumber=3,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/bao-cao-thuong-nien-phat-trien-ben-vung?pagenumber=1,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/tai-lieu-dai-hoi-dong-co-dong-thuong-nien-nam-2025,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thong-bao-moi-hop-dhdcd-thuong-nien-2025,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/dai-hoi-dong-co-dong-thuong-nien-nam-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong?pagenumber=1,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thong-bao-moi-hop-va-tai-lieu-dhdcd-nam-2024,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thu-moi-va-tai-lieu-dai-hoi-dong-co-dong-2023,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thu-moi-va-tai-lieu-dai-hoi-dong-co-dong-2022,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-quy-che-to-chuc-dhdcd-truc-tuyen-va-bo-phieu-dien-tu,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/bien-ban-nghi-quyet/imp-cbtt-bien-ban-va-nghi-quyet-dhdcd-nam-2021,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thu-moi-va-tai-lieu-dai-hoi-dong-co-dong-2021,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/bien-ban-nghi-quyet/imp-bien-ban-hop-va-nghi-quyet-dhdcd-thuong-nien-nam-2020,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thu-moi-va-tai-lieu-dai-hoi-dong-co-dong-2020,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/bien-ban-nghi-quyet/imp-bien-ban-hop-va-nghi-quyet-dhdcd-thuong-nien-nam-2019,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu/imp-thu-moi-va-tai-lieu-dai-hoi-dong-co-dong-23-04-2019,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu?pagenumber=2,not visited,0
+IMP,https://www.imexpharm.com/nha-dau-tu/dai-hoi-dong-co-dong/tai-lieu?pagenumber=3,not visited,0
+TRA,https://traphaco.com.vn/,200,1.6
+TRA,https://traphaco.com.vn/shareholder,200,0.9
+TRA,https://traphaco.com.vn/shareholder/annual-report,200,1.0
+TRA,https://traphaco.com.vn/shareholder/financial-reports,200,1.0
+TRA,https://traphaco.com.vn/shareholder/shareholder-meeting,200,0.8
+TRA,https://traphaco.com.vn/shareholder/info-disclosure,200,0.8
+TRA,https://traphaco.com.vn/shareholder/charter,200,0.9
+TRA,https://traphaco.com.vn/shareholder/management-report,200,0.6
+TRA,https://traphaco.com.vn/shareholder/whitepaper,200,0.6
+TRA,https://traphaco.com.vn/en/shareholder,200,0.6
+TRA,https://traphaco.com.vn/shareholder/governance,200,0.6
+TRA,https://traphaco.com.vn/en/shareholder/annual-report,200,0.7
+TRA,https://traphaco.com.vn/en/shareholder/financial-reports,200,0.7
+TRA,https://traphaco.com.vn/en/shareholder/shareholder-meeting,200,0.7
+TRA,https://traphaco.com.vn/en/shareholder/info-disclosure,200,0.7
+TRA,https://traphaco.com.vn/en/shareholder/charter,200,0.3
+TRA,https://traphaco.com.vn/en/shareholder/management-report,200,0.3
+TRA,https://traphaco.com.vn/en/shareholder/whitepaper,200,0.3
+TRA,https://traphaco.com.vn/en/co-dong,200,0.3
+TRA,https://traphaco.com.vn/en/shareholder/financial-reportsh,404,0.3
+TRA,https://traphaco.com.vn/en/shareholder/governance,200,0.3
+TRA,https://traphaco.com.vn/co-dong,200,0.5
